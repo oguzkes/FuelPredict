@@ -1,0 +1,47 @@
+[
+    {
+        "inputs": {
+            "engine_size_cc": 3687.0894,
+            "horsepower": 110.0,
+            "weight_kg": 1642.0043794,
+            "cylinders": 6.0
+        },
+        "expected_prediction": 13.07144574413092
+    },
+    {
+        "inputs": {
+            "engine_size_cc": 5735.4724,
+            "horsepower": 180.0,
+            "weight_kg": 1986.7345806,
+            "cylinders": 8.0
+        },
+        "expected_prediction": 18.29954041390984
+    },
+    {
+        "inputs": {
+            "engine_size_cc": 5211.086351999999,
+            "horsepower": 150.0,
+            "weight_kg": 1849.29609249,
+            "cylinders": 8.0
+        },
+        "expected_prediction": 15.78074553979913
+    },
+    {
+        "inputs": {
+            "engine_size_cc": 1966.4476799999998,
+            "horsepower": 88.0,
+            "weight_kg": 1483.2470499,
+            "cylinders": 4.0
+        },
+        "expected_prediction": 11.19119816398101
+    },
+    {
+        "inputs": {
+            "engine_size_cc": 6554.825599999999,
+            "horsepower": 150.0,
+            "weight_kg": 2266.60107289,
+            "cylinders": 8.0
+        },
+        "expected_prediction": 18.277332135583286
+    }
+]
